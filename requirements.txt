@@ -1,0 +1,13 @@
+@"
+openai
+pinecone-client
+langchain
+langchain-community
+fastapi
+uvicorn
+python-dotenv
+streamlit
+pandas
+requests
+tqdm
+"@ | Out-File -FilePath requirements.txt -Encoding utf8
